@@ -1,0 +1,19 @@
+{
+  "name": "palmtrade-ai",
+  "version": "0.1.0",
+  "description": "Noise-filtered crypto signal engine (research & education).",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node src/index.js",
+    "start": "NODE_ENV=production node src/index.js",
+    "lint": "node scripts/lint.js",
+    "test": "node scripts/selftest.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pino": "^9.3.2"
+  }
+}
